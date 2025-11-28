@@ -1,5 +1,7 @@
 # LM Studio Multi-Agent Chat
 
+FEEL FREE TO BUILD OFF OF THIS PROJECT
+
 A sleek, modern multi-agent chat application connected to LM Studio, featuring a Discord-inspired interface with round-robin bot orchestration, local memory system, and real-time WebSocket communication.
 
 ## 📋 Table of Contents
