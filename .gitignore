@@ -1,0 +1,12 @@
+node_modules/
+dist/
+data/
+data/memory/
+*.log
+logs/
+.DS_Store
+.env
+web/node_modules/
+web/dist/
+web/.vite/
+
